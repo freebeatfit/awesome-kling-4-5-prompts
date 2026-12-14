@@ -1,0 +1,3 @@
+{
+    "visual_style": "Loose sketchy hand-drawn black ink outlines with 100% flat solid color fills, zero shading gradients, extreme fisheye lens distortion, aggressive squash-and-stretch, and stark black-and-white sumi-e ink impact frames"
+  }

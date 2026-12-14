@@ -1,0 +1,259 @@
+{
+     "title": "Separate Honeymoons",
+  "format": "45 seconds, 16:9, 24 fps editorial target. Live-action period comedy in English. Two adult women seated opposite one another. Open mid-conversation. No title card.",
+  "setting": "London, 1888, fictional aristocratic household. Late afternoon after rain. A shuttered green drawing room, one tall window with ivory muslin, a coal fire out of frame. At the far edge of a small round walnut table, a low fluted silver teapot on folded linen. Two fine white cups of amber tea on matching saucers, teaspoons resting behind the handles. A plate of three untouched lemon cakes. Keep the space between the two faces clear.",
+  "cast": {
+    "C": {
+      "name": "Princess Camille, 20, French, screen left, looks right",
+      "face": "Short heart-shaped face, high round cheeks, small rounded chin. Wide-set grey-blue eyes beneath fine curved brows. Honey-coloured lashes. Small upturned nose with a faint spray of freckles. Rosebud upper lip, fuller lower lip. One cheek dimples a fraction before she laughs. The proportions give her a doll-like appearance. Preserve fine translucent hairs at her temples, pores beside her nose and natural colour around the eyelids.",
+      "hair_and_dress": "Strawberry-blonde hair in two soft waves swept up into a high coil. Three short curls over the brow. Pearl-tipped gold comb tucked into the coil. Blush silk faille day dress, fitted pointed waist, back drape over a small bustle. Scalloped ivory lace standing collar. Hand-shaped silk sweet peas trail from her left shoulder to the centre seam, pale pink at the tips and deep raspberry inside each fold. Narrow sleeves finish in translucent lace cuffs. One small pear-shaped pearl under each ear. Oval pink sapphire on left ring finger.",
+      "voice": "Fluent English with a light native Parisian French accent and British-taught vocabulary. Clear, forward, bright middle register. Join small words in a single breath and let the final stressed vowel carry the thought. She speaks faster when confessing, very carefully when lying. Her worst remarks sound solicitous."
+    },
+    "J": {
+      "name": "Ji-won Han, 25, Korean, screen right, looks left",
+      "face": "Long oval face, softly raised cheekbones narrowing to a small rounded chin. Straight dark brows, the left slightly higher. Long dark-brown eyes, shallow upper lid crease, rounded inner corners, gently lifted outer corners. Soft fullness under the lashes catches window light. Slim straight nose, sharply outlined Cupid’s bow, muted mulberry lips. A tiny beauty mark below her left eye. Warm ivory skin with faint colour at the ears.",
+      "hair_and_dress": "Glossy black hair parted just off centre, brushed into a broad braided chignon high behind the crown. A single curved wisp at the temple. Two gold ginkgo leaves set with seed pearls follow the curve above her left ear. Peacock-blue silk cut velvet over midnight satin. Fitted high-neck bodice, diagonal pleats meeting at a gold ginkgo clasp with one dangling baroque pearl. Shaped sleeves with satin turnbacks, fan-pleated bustle at the back. Tiny gold studs. Rectangular emerald on left ring finger.",
+      "voice": "Fluent English with a light native Seoul Korean accent. Warm lower middle register, clean vowel centres, a small melodic lift as she opens a thought, a quiet downward finish. Compress the polite lead-in and give the crucial noun its full length. When amused she gets quieter. Keep consonants intelligible."
+    }
+  },
+  "performance": "Old friends in private. Each hopes to make the other lose composure while retaining her own. Give them ordinary breathing, uneven blinks and a living resting face. Perform the accents lightly with the English as written. No added syllables, comic accent imitation, extra lines or overlapping words. Only the named speaker articulates. Keep the listener active through the eyes. When the camera stays on a listener the other voice continues from the correct side.",
+  "camera": "Use a fixed 40 mm seated two-shot and matched 65 mm singles across the near shoulder. Reserve 85 mm for two moments of recognition. Keep the lens at seated eye height on one side of the table. Leave a soft sliver of the listener’s sleeve and a glint of the pot in the reverse angles. Cut on a thought or a glance. No orbits, push-ins or cutaways to either man. Soft daylight from the window grazes both faces from the same end of the table. Dark green wall on the shadow side. Keep texture in the pale lace and black hair. Fine grain in the shadows. No skin smoothing, captions or visible text.",
+  "tea": "Camille has the rose rim, Ji-won the blue rim. Each raises only her own cup by its handle with her right hand. Thumb and forefinger close around the handle, middle finger supports the curve. Keep the other fingers loosely folded. Saucers stay down. Rim touches the lower lip before the small tilt. Level cup, separate from lips, swallow, then speak. Left hands remain free, rings stay on throughout.",
+  "sound": "Close intelligible dialogue at consistent distance with a short furnished-room reflection. Keep voices near centre, Camille slightly left, Ji-won slightly right. Carry the same faint hearth and wet street ambience through every cut. One carriage far outside fades before the first answer. Let small breaths through. China sounds only on contact. Keep fabric below the voices. No score, comedy stings, audience laughter, amplified slurping or narrator.",
+  "timeline": [
+    {
+      "seconds": [
+        0,
+        4
+      ],
+      "picture": "40 mm two-shot, both faces and hands visible.",
+      "dialogue": [
+        {
+          "at": 0,
+          "until": 3.78,
+          "who": "C",
+          "line": "I knew my fiancé was coming from half a mile away."
+        }
+      ],
+      "performance_and_sound": "Start on the first syllable. Camille leans in as if sharing a romantic confidence. Ji-won is already raising her blue cup. She takes one small sip at 1.1, lowers it, swallows and sets it down at 3.2. A fine china tick. Her eyes stay on Camille."
+    },
+    {
+      "seconds": [
+        4,
+        7.5
+      ],
+      "picture": "65 mm on Ji-won. Stay on her for the answer.",
+      "dialogue": [
+        {
+          "at": 4,
+          "until": 5.15,
+          "who": "J",
+          "line": "The carriage?"
+        },
+        {
+          "at": 5.42,
+          "until": 7.05,
+          "who": "C",
+          "line": "No. The wind changed."
+        }
+      ],
+      "performance_and_sound": "Ji-won offers the obvious explanation with a kindly head tilt. Camille answers off camera in a softer register, dropping on changed. Ji-won starts a polite nod and stops halfway. Her nostrils flare once as she holds in a laugh."
+    },
+    {
+      "seconds": [
+        7.5,
+        11.7
+      ],
+      "picture": "65 mm on Camille, Ji-won speaking from the right.",
+      "dialogue": [
+        {
+          "at": 7.6,
+          "until": 10.15,
+          "who": "J",
+          "line": "Mine smells of wet horse."
+        },
+        {
+          "at": 10.37,
+          "until": 11.64,
+          "who": "C",
+          "line": "Well, he rides."
+        }
+      ],
+      "performance_and_sound": "Camille takes a small sip from the rose cup at 8.1. At horse her eyes lift over the rim. She levels the cup, swallows and offers a generous excuse. Lower the cup to its saucer after rides."
+    },
+    {
+      "seconds": [
+        11.7,
+        15.3
+      ],
+      "picture": "65 mm on Ji-won. Cut to Camille at 14.4 while the last word is still audible.",
+      "dialogue": [
+        {
+          "at": 11.85,
+          "until": 14.85,
+          "who": "J",
+          "line": "Camille. He’s terrified of horses."
+        }
+      ],
+      "performance_and_sound": "Ji-won uses her friend’s name as a gentle correction. Her head stays still. Give terrified the stress, then fall quietly through horses. Camille presses her lips together. A small breath escapes through her nose."
+    },
+    {
+      "seconds": [
+        15.3,
+        19.5
+      ],
+      "picture": "40 mm two-shot. Keep both rings and both faces in view.",
+      "dialogue": [
+        {
+          "at": 15.4,
+          "until": 17.65,
+          "who": "C",
+          "line": "I gave Henry soap for Christmas."
+        },
+        {
+          "at": 17.9,
+          "until": 19.25,
+          "who": "J",
+          "line": "Did he use it?"
+        }
+      ],
+      "performance_and_sound": "Camille straightens her cuff to regain her dignity. Ji-won leans forward for the first time, genuinely interested. A little velvet friction as her elbow moves."
+    },
+    {
+      "seconds": [
+        19.5,
+        22.3
+      ],
+      "picture": "65 mm on Camille. Hold beyond the answer.",
+      "dialogue": [
+        {
+          "at": 19.55,
+          "until": 21.55,
+          "who": "C",
+          "line": "He had it monogrammed."
+        }
+      ],
+      "performance_and_sound": "Camille delivers the whole line on one breath. Let the final word slow down. She gives one proud little nod, as if this were excellent news. Ji-won lets out a short, closed-mouth laugh off camera."
+    },
+    {
+      "seconds": [
+        22.3,
+        27.2
+      ],
+      "picture": "65 mm on Ji-won, then Camille at 24.9.",
+      "dialogue": [
+        {
+          "at": 22.42,
+          "until": 24.84,
+          "who": "J",
+          "line": "I’m dreading my wedding, Camille."
+        },
+        {
+          "at": 25.01,
+          "until": 27.08,
+          "who": "C",
+          "line": "Me too. My own, obviously."
+        }
+      ],
+      "performance_and_sound": "Ji-won looks at her emerald and lets her public smile go. For a moment she means it. Camille answers too quickly, sees the possible insult and adds the correction in a smaller voice. Her eyes check whether it landed."
+    },
+    {
+      "seconds": [
+        27.2,
+        31.7
+      ],
+      "picture": "40 mm two-shot. No insert. Let us discover their hands.",
+      "dialogue": [
+        {
+          "at": 27.32,
+          "until": 30.18,
+          "who": "J",
+          "line": "We could always give the rings back."
+        }
+      ],
+      "performance_and_sound": "Ji-won says it like a perfectly practical proposal. On back Camille folds her right hand over her pink sapphire. A fraction later Ji-won hides her own emerald beneath her right palm. A tiny lace rustle. Both look down, then catch each other looking. Give the audience the full silent beat."
+    },
+    {
+      "seconds": [
+        31.7,
+        34
+      ],
+      "picture": "85 mm on Camille.",
+      "dialogue": [
+        {
+          "at": 31.83,
+          "until": 33.25,
+          "who": "C",
+          "line": "Don’t be vulgar."
+        }
+      ],
+      "performance_and_sound": "Camille’s brows lift in genuine offence. Say vulgar softly, with the care of a hostess correcting table manners. Her cheek dimples only after her lips close."
+    },
+    {
+      "seconds": [
+        34,
+        38.2
+      ],
+      "picture": "65 mm on Ji-won, reverse to Camille at 36.65.",
+      "dialogue": [
+        {
+          "at": 34.05,
+          "until": 36.55,
+          "who": "J",
+          "line": "Where are you honeymooning?"
+        },
+        {
+          "at": 36.85,
+          "until": 37.78,
+          "who": "C",
+          "line": "Paris."
+        }
+      ],
+      "performance_and_sound": "Ji-won politely changes the subject. Camille answers with a little rush of pleasure. Her gaze drifts briefly toward the window as she pictures the trip."
+    },
+    {
+      "seconds": [
+        38.2,
+        41.1
+      ],
+      "picture": "85 mm on Ji-won. Camille answers off camera.",
+      "dialogue": [
+        {
+          "at": 38.26,
+          "until": 39.15,
+          "who": "J",
+          "line": "And Henry?"
+        },
+        {
+          "at": 39.55,
+          "until": 40.32,
+          "who": "C",
+          "line": "Bath."
+        }
+      ],
+      "performance_and_sound": "Ji-won asks with polite interest. Camille gives the English spa town its ordinary British pronunciation, as matter-of-factly as Paris. Ji-won’s eyes narrow with delight. The corner of her mouth moves before the next question."
+    },
+    {
+      "seconds": [
+        41.1,
+        45
+      ],
+      "picture": "Return to opening two-shot. No fade.",
+      "dialogue": [
+        {
+          "at": 41.12,
+          "until": 42.23,
+          "who": "J",
+          "line": "For how long?"
+        },
+        {
+          "at": 42.48,
+          "until": 43.91,
+          "who": "C",
+          "line": "Until he’s clean."
+        }
+      ],
+      "performance_and_sound": "Ji-won asks very quietly. Camille looks straight at her and answers with sincere concern, landing low on clean. Ji-won starts to lift her cup, gives one involuntary snort and returns it to the saucer with a double tick. Camille’s cheek dimples. Cut on their shared look at 45."
+    }
+  ]
+}
