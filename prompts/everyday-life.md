@@ -5,9 +5,9 @@
 <a id="x-2131397988937506943"></a>
 ### Two people face each other in the rain
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131397988937506943&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2131397988937506943.jpg" width="260" alt="Two people face each other in the rain" title="Two people face each other in the rain"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131397988937506943&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2131397988937506943.jpg" width="260" alt="Two people face each other in the rain" title="Two people face each other in the rain"></a>
 
-`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2131397988937506943) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131397988937506943&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2131397988937506943) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131397988937506943&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -77,7 +77,7 @@
 <a id="fb-bakery-window"></a>
 ### 45-second one-take bakery handoff
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-bakery-window&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-bakery-window&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -95,7 +95,7 @@ One continuous shot from outside a corner bakery before sunrise. Keep the same s
 <a id="fb-orchestra-pit"></a>
 ### 38 seconds from the orchestra pit to the empty stage
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-orchestra-pit&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-orchestra-pit&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -113,7 +113,7 @@ One continuous take in an empty theater just before rehearsal. Follow an assista
 <a id="fb-tide-measure"></a>
 ### 35 seconds to measure a rising tide
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-tide-measure&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-tide-measure&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -131,9 +131,9 @@ A continuous eye-level shot across a rocky harbor stair. Start on a grandparent 
 <a id="pika-tangerine-courier"></a>
 ### Tangerine courier
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-tangerine-courier&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/pika-tangerine-courier.jpg" width="260" alt="Tangerine courier" title="Tangerine courier"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-tangerine-courier&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/pika-tangerine-courier.jpg" width="260" alt="Tangerine courier" title="Tangerine courier"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81bb-a2ba-d95cf88aace2) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-tangerine-courier&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81bb-a2ba-d95cf88aace2) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-tangerine-courier&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>

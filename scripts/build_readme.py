@@ -11,7 +11,7 @@ try:
 except ImportError:
     from sync import CATEGORIES, MODEL, ROOT, read_local, write_if_changed
 
-PAGE_URL = "https://freebeat.ai/kling-ai-video-generator"
+PAGE_URL = "https://freebeat.ai/kling-4-5-ai-video-generator"
 REPO = "https://github.com/freebeatfit/awesome-kling-4-5-prompts"
 SISTER = "https://github.com/freebeatfit/awesome-kling-video-prompts"
 README_LIMIT = 512_000

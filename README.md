@@ -4,13 +4,13 @@
 
 > More Kling versions · **[Awesome Kling Video Prompts →](https://github.com/freebeatfit/awesome-kling-video-prompts)**
 
-<p align="center"><a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132137848446804431&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132137848446804431.jpg" width="240" alt="Beatbox and double-time rap in a tunnel" title="Beatbox and double-time rap in a tunnel"></a> <a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-drain-line&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/runware-drain-line.jpg" width="240" alt="Drain Line chorus draft" title="Drain Line chorus draft"></a> <a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131774813974696376&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131774813974696376.jpg" width="240" alt="Copper-helmet sword practice at dusk" title="Copper-helmet sword practice at dusk"></a></p>
-<p align="center"><a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131292990962549182&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131292990962549182.jpg" width="240" alt="A sapling casts the shadow of a mature tree" title="A sapling casts the shadow of a mature tree"></a> <a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132268398503772345&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132268398503772345.jpg" width="240" alt="Fisheye ink animation and a weapon transformation" title="Fisheye ink animation and a weapon transformation"></a> <a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-latte-leaf&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/fal-latte-leaf.jpg" width="240" alt="Leaf in latte foam" title="Leaf in latte foam"></a></p>
-<p align="center"><a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132455644225749331&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132455644225749331.jpg" width="240" alt="Separate Honeymoons" title="Separate Honeymoons"></a> <a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131397988937506943&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131397988937506943.jpg" width="240" alt="Two people face each other in the rain" title="Two people face each other in the rain"></a> <a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131738668889247793&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131738668889247793.jpg" width="240" alt="A Korean drama held in one take" title="A Korean drama held in one take"></a></p>
+<p align="center"><a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132137848446804431&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132137848446804431.jpg" width="240" alt="Beatbox and double-time rap in a tunnel" title="Beatbox and double-time rap in a tunnel"></a> <a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-drain-line&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/runware-drain-line.jpg" width="240" alt="Drain Line chorus draft" title="Drain Line chorus draft"></a> <a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131774813974696376&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131774813974696376.jpg" width="240" alt="Copper-helmet sword practice at dusk" title="Copper-helmet sword practice at dusk"></a></p>
+<p align="center"><a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131292990962549182&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131292990962549182.jpg" width="240" alt="A sapling casts the shadow of a mature tree" title="A sapling casts the shadow of a mature tree"></a> <a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132268398503772345&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132268398503772345.jpg" width="240" alt="Fisheye ink animation and a weapon transformation" title="Fisheye ink animation and a weapon transformation"></a> <a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-latte-leaf&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/fal-latte-leaf.jpg" width="240" alt="Leaf in latte foam" title="Leaf in latte foam"></a></p>
+<p align="center"><a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132455644225749331&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132455644225749331.jpg" width="240" alt="Separate Honeymoons" title="Separate Honeymoons"></a> <a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131397988937506943&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131397988937506943.jpg" width="240" alt="Two people face each other in the rain" title="Two people face each other in the rain"></a> <a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131738668889247793&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131738668889247793.jpg" width="240" alt="A Korean drama held in one take" title="A Korean drama held in one take"></a></p>
 
 **57 prompts from 13 creators, updated daily**
 
-**[▶ Make a Kling video now →](https://freebeat.ai/kling-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+**[▶ Make a Kling video now →](https://freebeat.ai/kling-4-5-ai-video-generator?utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 **Up to 45 s** in one generation. **52,000-character English prompts.** Kling 4.5 Preview by Kuaishou turns text or start/end frames into multi-shot stories, anime action and long takes with native sound. Draft at **480p** and finish at **1080p**.
 
@@ -53,9 +53,9 @@
 <a id="x-2132137848446804431"></a>
 ### Beatbox and double-time rap in a tunnel
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132137848446804431&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132137848446804431.jpg" width="260" alt="Beatbox and double-time rap in a tunnel" title="Beatbox and double-time rap in a tunnel"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132137848446804431&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132137848446804431.jpg" width="260" alt="Beatbox and double-time rap in a tunnel" title="Beatbox and double-time rap in a tunnel"></a>
 
-`Kling 4.5 Preview` · [@plasm0](https://x.com/plasm0/status/2132137848446804431) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132137848446804431&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@plasm0](https://x.com/plasm0/status/2132137848446804431) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132137848446804431&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -94,7 +94,7 @@ Audio priorities: the beatbox must sound like a real human mouth through a singl
 <a id="fb-bus-stop-cypher"></a>
 ### A bus stop becomes the rhythm section
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-bus-stop-cypher&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-bus-stop-cypher&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -112,7 +112,7 @@ Blue-hour bus stop outside a closed market. Three friends make an original beat 
 <a id="fb-fridge-voice"></a>
 ### The fridge hum becomes the hook
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-fridge-voice&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-fridge-voice&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -126,7 +126,7 @@ Square close-up of a singer sitting on the kitchen floor in the blue light of an
 <a id="fb-laundromat-chorus"></a>
 ### A laundromat lights up on the chorus
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-laundromat-chorus&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-laundromat-chorus&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -144,7 +144,7 @@ Vertical live-action music video. Midnight laundromat, lavender fluorescent spil
 <a id="fb-quarry-duet"></a>
 ### Two singers trade one line across a quarry
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-quarry-duet&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-quarry-duet&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -162,9 +162,9 @@ At blue hour two vocalists face one another from opposite ends of a flooded ston
 <a id="runware-drain-line"></a>
 ### Drain Line chorus draft
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-drain-line&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/runware-drain-line.jpg" width="260" alt="Drain Line chorus draft" title="Drain Line chorus draft"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-drain-line&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/runware-drain-line.jpg" width="260" alt="Drain Line chorus draft" title="Drain Line chorus draft"></a>
 
-`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-drain-line&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-drain-line&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -181,9 +181,9 @@ Create a single uninterrupted chorus shot for the electro-folk single 'Drain Lin
 <a id="x-2131774813974696376"></a>
 ### Copper-helmet sword practice at dusk
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131774813974696376&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131774813974696376.jpg" width="260" alt="Copper-helmet sword practice at dusk" title="Copper-helmet sword practice at dusk"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131774813974696376&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131774813974696376.jpg" width="260" alt="Copper-helmet sword practice at dusk" title="Copper-helmet sword practice at dusk"></a>
 
-`Kling 4.5 Preview` · [@aiIgnatius](https://x.com/aiIgnatius/status/2131774813974696376) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131774813974696376&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@aiIgnatius](https://x.com/aiIgnatius/status/2131774813974696376) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131774813974696376&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -197,9 +197,9 @@ Cinematic 30-second sequence of a woman practising her sword skills in the middl
 <a id="x-2131416055134216523"></a>
 ### Rodeo bull ride with smash cuts
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131416055134216523&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131416055134216523.jpg" width="260" alt="Rodeo bull ride with smash cuts" title="Rodeo bull ride with smash cuts"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131416055134216523&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131416055134216523.jpg" width="260" alt="Rodeo bull ride with smash cuts" title="Rodeo bull ride with smash cuts"></a>
 
-`Kling 4.5 Preview` · [@gillesguerraz](https://x.com/gillesguerraz/status/2131416055134216523) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131416055134216523&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@gillesguerraz](https://x.com/gillesguerraz/status/2131416055134216523) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131416055134216523&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -213,9 +213,9 @@ Multishot : man is riding a wild bull, rodeo, fast smash cuts, shaky handheld ca
 <a id="fal-rain-tram"></a>
 ### Red tram in a rain-soaked city
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-rain-tram&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/fal-rain-tram.jpg" width="260" alt="Red tram in a rain-soaked city" title="Red tram in a rain-soaked city"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-rain-tram&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/fal-rain-tram.jpg" width="260" alt="Red tram in a rain-soaked city" title="Red tram in a rain-soaked city"></a>
 
-`Kling 4.5 Preview` · [fal](https://fal.ai/models/kling/v4.5-preview/text-to-video?share=04fafb7d-af3b-4dd3-88fa-41ff122b107a) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-rain-tram&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [fal](https://fal.ai/models/kling/v4.5-preview/text-to-video?share=04fafb7d-af3b-4dd3-88fa-41ff122b107a) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-rain-tram&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -229,7 +229,7 @@ A tracking shot follows a red vintage tram through a rain-soaked city street at 
 <a id="fb-kite-rooftops"></a>
 ### A kite relay crosses three rooftops
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-kite-rooftops&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-kite-rooftops&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -247,7 +247,7 @@ Late afternoon on a row of low seaside rooftops. A long crimson kite tail keeps 
 <a id="fb-roller-rink"></a>
 ### Two skaters save the last rink record
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-roller-rink&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-roller-rink&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -264,7 +264,7 @@ Indoor roller rink after closing. A vinyl record rolls upright across the glossy
 <a id="fb-sailcloth-sprint"></a>
 ### A sailcloth sprint ends at the harbor flagpole
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-sailcloth-sprint&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-sailcloth-sprint&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -278,9 +278,9 @@ A sailmaker's apprentice in a striped shirt races beside a strip of sailcloth bl
 <a id="pika-leek-duel"></a>
 ### Leek duel
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-leek-duel&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-leek-duel.jpg" width="260" alt="Leek duel" title="Leek duel"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-leek-duel&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-leek-duel.jpg" width="260" alt="Leek duel" title="Leek duel"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81bb-92dd-d193ca87b61b) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-leek-duel&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81bb-92dd-d193ca87b61b) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-leek-duel&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -309,9 +309,9 @@ Avoid: text, logos, HDR, crushed blacks, neon, teal-and-orange, glow, sparks, sl
 <a id="x-2131292990962549182"></a>
 ### A sapling casts the shadow of a mature tree
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131292990962549182&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131292990962549182.jpg" width="260" alt="A sapling casts the shadow of a mature tree" title="A sapling casts the shadow of a mature tree"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131292990962549182&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131292990962549182.jpg" width="260" alt="A sapling casts the shadow of a mature tree" title="A sapling casts the shadow of a mature tree"></a>
 
-`Kling 4.5 Preview` · [@umesh_ai](https://x.com/umesh_ai/status/2131292990962549182) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131292990962549182&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@umesh_ai](https://x.com/umesh_ai/status/2131292990962549182) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131292990962549182&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -325,7 +325,7 @@ Avoid: text, logos, HDR, crushed blacks, neon, teal-and-orange, glow, sparks, sl
 <a id="fal-lighthouse"></a>
 ### A lighthouse keeper climbs at dusk
 
-`Kling 4.5 Preview` · [fal OpenAPI](https://fal.ai/api/openapi/queue/openapi.json?endpoint_id=kling/v4.5-preview/text-to-video) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-lighthouse&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [fal OpenAPI](https://fal.ai/api/openapi/queue/openapi.json?endpoint_id=kling/v4.5-preview/text-to-video) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-lighthouse&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -339,7 +339,7 @@ A lighthouse keeper climbs a spiral staircase at dusk, lantern in hand, as waves
 <a id="fb-last-ferry"></a>
 ### The last ferry waits for one passenger
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-last-ferry&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-last-ferry&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -357,7 +357,7 @@ Rainy island ferry dock. The ferry captain keeps spotting something that makes h
 <a id="fb-last-seat"></a>
 ### One empty seat at the end of the world
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-last-seat&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-last-seat&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -375,7 +375,7 @@ A town cinema is shutting down. The last audience member is an elderly tailor wh
 <a id="fb-spare-key"></a>
 ### The spare key under the floorboard
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-spare-key&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-spare-key&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -393,7 +393,7 @@ A narrow walk-up hallway on moving day. A red skipping rope is tied around the h
 <a id="higgsfield-cinematic-sunset"></a>
 ### A cinematic scene at sunset
 
-`Kling 4.5 Preview` · [Higgsfield](https://open.higgsfield.ai/models/kling-video/v4.5-preview/text-to-video/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=higgsfield-cinematic-sunset&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Higgsfield](https://open.higgsfield.ai/models/kling-video/v4.5-preview/text-to-video/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=higgsfield-cinematic-sunset&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -407,9 +407,9 @@ A cinematic scene at sunset
 <a id="pika-parasol-spiral"></a>
 ### Parasol spiral
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-parasol-spiral&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-parasol-spiral.jpg" width="260" alt="Parasol spiral" title="Parasol spiral"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-parasol-spiral&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-parasol-spiral.jpg" width="260" alt="Parasol spiral" title="Parasol spiral"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81ed-9870-c8b9e9713fe2) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-parasol-spiral&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81ed-9870-c8b9e9713fe2) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-parasol-spiral&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -435,9 +435,9 @@ Avoid: text, logos, HDR, crushed blacks, neon, teal-and-orange, glow, sparkles, 
 <a id="pika-wave-flats"></a>
 ### Wave flats
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-wave-flats&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-wave-flats.jpg" width="260" alt="Wave flats" title="Wave flats"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-wave-flats&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-wave-flats.jpg" width="260" alt="Wave flats" title="Wave flats"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-8127-bfe4-f8c4b17a3404) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-wave-flats&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-8127-bfe4-f8c4b17a3404) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-wave-flats&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -467,9 +467,9 @@ Avoid: text, logos, HDR, crushed blacks, neon, teal-and-orange, glow, sparkles, 
 <a id="runware-organ-bellows"></a>
 ### Pipe organ bellows
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-organ-bellows&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/runware-organ-bellows.jpg" width="260" alt="Pipe organ bellows" title="Pipe organ bellows"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-organ-bellows&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/runware-organ-bellows.jpg" width="260" alt="Pipe organ bellows" title="Pipe organ bellows"></a>
 
-`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-organ-bellows&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-organ-bellows&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -486,9 +486,9 @@ A single continuous, locked-off portrait shot inside a pipe organ restoration wo
 <a id="x-2132268398503772345"></a>
 ### Fisheye ink animation and a weapon transformation
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132268398503772345&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132268398503772345.jpg" width="260" alt="Fisheye ink animation and a weapon transformation" title="Fisheye ink animation and a weapon transformation"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132268398503772345&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132268398503772345.jpg" width="260" alt="Fisheye ink animation and a weapon transformation" title="Fisheye ink animation and a weapon transformation"></a>
 
-`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132268398503772345&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132268398503772345&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -504,9 +504,9 @@ A single continuous, locked-off portrait shot inside a pipe organ restoration wo
 <a id="x-2132223767879569417"></a>
 ### Hotaru and the ruined shrine
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132223767879569417&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132223767879569417.jpg" width="260" alt="Hotaru and the ruined shrine" title="Hotaru and the ruined shrine"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132223767879569417&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132223767879569417.jpg" width="260" alt="Hotaru and the ruined shrine" title="Hotaru and the ruined shrine"></a>
 
-`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2132223767879569417) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132223767879569417&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2132223767879569417) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132223767879569417&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -667,9 +667,9 @@ A single continuous, locked-off portrait shot inside a pipe organ restoration wo
 <a id="x-2132517559983276157"></a>
 ### A tabby runs a rainy ramen stall
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132517559983276157&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132517559983276157.jpg" width="260" alt="A tabby runs a rainy ramen stall" title="A tabby runs a rainy ramen stall"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132517559983276157&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132517559983276157.jpg" width="260" alt="A tabby runs a rainy ramen stall" title="A tabby runs a rainy ramen stall"></a>
 
-`Kling 4.5 Preview` · [@minchoi](https://x.com/minchoi/status/2132517559983276157) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132517559983276157&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@minchoi](https://x.com/minchoi/status/2132517559983276157) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132517559983276157&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -683,7 +683,7 @@ A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steami
 <a id="fb-bell-cloud"></a>
 ### A cloud apprentice catches a falling bell
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-bell-cloud&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-bell-cloud&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -701,7 +701,7 @@ Pastel cel animation with windswept pencil lines. A novice cloud shepherd in a m
 <a id="fb-paper-wasp"></a>
 ### A paper wasp steals the carnival lights
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-paper-wasp&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-paper-wasp&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -718,7 +718,7 @@ Pastel cel animation with windswept pencil lines. A novice cloud shepherd in a m
 <a id="fb-train-shadow"></a>
 ### The shadow train outruns its engine
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-train-shadow&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-train-shadow&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -736,7 +736,7 @@ Hand-drawn cel anime, navy night and sodium-orange light. A short freight engine
 <a id="higgsfield-pool-anime"></a>
 ### Fire and ice in a drained swimming pool
 
-`Kling 4.5 Preview` · [Higgsfield](https://open.higgsfield.ai/models/kling-video/v4.5-preview/text-to-video/playground) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=higgsfield-pool-anime&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Higgsfield](https://open.higgsfield.ai/models/kling-video/v4.5-preview/text-to-video/playground) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=higgsfield-pool-anime&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -750,9 +750,9 @@ Hand-drawn cel anime, navy night and sodium-orange light. A short freight engine
 <a id="pika-paper-whale"></a>
 ### Paper whale
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-paper-whale&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-paper-whale.jpg" width="260" alt="Paper whale" title="Paper whale"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-paper-whale&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-paper-whale.jpg" width="260" alt="Paper whale" title="Paper whale"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81cf-90c1-f6aca3257c22) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-paper-whale&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81cf-90c1-f6aca3257c22) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-paper-whale&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -773,9 +773,9 @@ Avoid: text, logos, photorealism, glossy 3D, glow, sparkles.
 <a id="fal-latte-leaf"></a>
 ### Leaf in latte foam
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-latte-leaf&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/fal-latte-leaf.jpg" width="260" alt="Leaf in latte foam" title="Leaf in latte foam"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-latte-leaf&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/fal-latte-leaf.jpg" width="260" alt="Leaf in latte foam" title="Leaf in latte foam"></a>
 
-`Kling 4.5 Preview` · [fal](https://fal.ai/models/kling/v4.5-preview/text-to-video?share=41f79b4d-7ca6-4d09-84bb-6876ef66fa1e) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-latte-leaf&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [fal](https://fal.ai/models/kling/v4.5-preview/text-to-video?share=41f79b4d-7ca6-4d09-84bb-6876ef66fa1e) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-latte-leaf&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -789,7 +789,7 @@ Close-up of a barista pouring steamed milk into a cup, a leaf pattern forming in
 <a id="fb-loop-station"></a>
 ### A pocket looper turns workshop sounds into a beat
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-loop-station&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-loop-station&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -806,7 +806,7 @@ Vertical product spot, cool drafting table and warm work lamp. A brushed-silver 
 <a id="fb-rain-shell"></a>
 ### A rain shell turns one falling bead into the reveal
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-rain-shell&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-rain-shell&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -823,7 +823,7 @@ A deep-orange cycling rain shell zipped onto a matte black mannequin. The invisi
 <a id="fb-reusable-bottle"></a>
 ### A bottle ad built around one click
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-reusable-bottle&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-reusable-bottle&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -837,9 +837,9 @@ Square studio spot for a moss-green steel bottle with a cream cap. A single hand
 <a id="runware-rare-book-cradle"></a>
 ### Rare-book cradle showcase from an end frame
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-rare-book-cradle&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/runware-rare-book-cradle.jpg" width="260" alt="Rare-book cradle showcase from an end frame" title="Rare-book cradle showcase from an end frame"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-rare-book-cradle&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/runware-rare-book-cradle.jpg" width="260" alt="Rare-book cradle showcase from an end frame" title="Rare-book cradle showcase from an end frame"></a>
 
-`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-rare-book-cradle&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-rare-book-cradle&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -856,9 +856,9 @@ Create a vertical catalog product showcase for a rare-book reading cradle. Use <
 <a id="x-2132455644225749331"></a>
 ### Separate Honeymoons
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132455644225749331&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132455644225749331.jpg" width="260" alt="Separate Honeymoons" title="Separate Honeymoons"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132455644225749331&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2132455644225749331.jpg" width="260" alt="Separate Honeymoons" title="Separate Honeymoons"></a>
 
-`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2132455644225749331) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132455644225749331&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2132455644225749331) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132455644225749331&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1130,7 +1130,7 @@ Create a vertical catalog product showcase for a rare-book reading cradle. Use <
 <a id="x-2131698571703730203"></a>
 ### Four lines of Japanese dialogue by the river
 
-`Kling 4.5 Preview` · [@tanabe_fragm](https://x.com/tanabe_fragm/status/2131698571703730203) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131698571703730203&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@tanabe_fragm](https://x.com/tanabe_fragm/status/2131698571703730203) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131698571703730203&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1152,7 +1152,7 @@ Audio is only their voices, footsteps, the river, and distant traffic — no bac
 <a id="fb-checkout-ramen"></a>
 ### A cashier checks out an invisible bowl
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-checkout-ramen&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-checkout-ramen&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1169,7 +1169,7 @@ Late-night corner shop. Vertical medium two-shot across the counter. A cashier w
 <a id="fb-keys-at-breakfast"></a>
 ### The keys stay on the breakfast table
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-keys-at-breakfast&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-keys-at-breakfast&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1187,7 +1187,7 @@ A small kitchen in morning light. Siblings sit opposite one another. On the tabl
 <a id="fb-room-service"></a>
 ### Room service delivers a single ice cube
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-room-service&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-room-service&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1205,9 +1205,9 @@ Night hotel corridor, warm practical lights. One bellhop holds a silver tray and
 <a id="pika-verdict"></a>
 ### The verdict
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-verdict&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-verdict.jpg" width="260" alt="The verdict" title="The verdict"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-verdict&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-verdict.jpg" width="260" alt="The verdict" title="The verdict"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-8180-8cb5-e1bfc23fc0f6) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-verdict&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-8180-8cb5-e1bfc23fc0f6) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-verdict&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1233,9 +1233,9 @@ Avoid: text, logos, HDR, crushed blacks, neon, teal-and-orange, slow motion, cry
 <a id="runware-organ-volunteer"></a>
 ### Pipe organ volunteer briefing
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-organ-volunteer&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/runware-organ-volunteer.jpg" width="260" alt="Pipe organ volunteer briefing" title="Pipe organ volunteer briefing"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-organ-volunteer&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/runware-organ-volunteer.jpg" width="260" alt="Pipe organ volunteer briefing" title="Pipe organ volunteer briefing"></a>
 
-`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-organ-volunteer&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-organ-volunteer&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1252,9 +1252,9 @@ Create a single locked-off, chest-up talking-head shot for a concert hall volunt
 <a id="x-2131397988937506943"></a>
 ### Two people face each other in the rain
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131397988937506943&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131397988937506943.jpg" width="260" alt="Two people face each other in the rain" title="Two people face each other in the rain"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131397988937506943&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131397988937506943.jpg" width="260" alt="Two people face each other in the rain" title="Two people face each other in the rain"></a>
 
-`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2131397988937506943) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131397988937506943&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2131397988937506943) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131397988937506943&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1324,7 +1324,7 @@ Create a single locked-off, chest-up talking-head shot for a concert hall volunt
 <a id="fb-bakery-window"></a>
 ### 45-second one-take bakery handoff
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-bakery-window&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-bakery-window&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1342,7 +1342,7 @@ One continuous shot from outside a corner bakery before sunrise. Keep the same s
 <a id="fb-orchestra-pit"></a>
 ### 38 seconds from the orchestra pit to the empty stage
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-orchestra-pit&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-orchestra-pit&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1360,7 +1360,7 @@ One continuous take in an empty theater just before rehearsal. Follow an assista
 <a id="fb-tide-measure"></a>
 ### 35 seconds to measure a rising tide
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-tide-measure&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-tide-measure&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1378,9 +1378,9 @@ A continuous eye-level shot across a rocky harbor stair. Start on a grandparent 
 <a id="pika-tangerine-courier"></a>
 ### Tangerine courier
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-tangerine-courier&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-tangerine-courier.jpg" width="260" alt="Tangerine courier" title="Tangerine courier"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-tangerine-courier&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-tangerine-courier.jpg" width="260" alt="Tangerine courier" title="Tangerine courier"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81bb-a2ba-d95cf88aace2) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-tangerine-courier&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81bb-a2ba-d95cf88aace2) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-tangerine-courier&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1411,9 +1411,9 @@ Avoid: text, logos, HDR, crushed blacks, neon, teal-and-orange, glow, sparkles, 
 <a id="x-2131738668889247793"></a>
 ### A Korean drama held in one take
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131738668889247793&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131738668889247793.jpg" width="260" alt="A Korean drama held in one take" title="A Korean drama held in one take"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131738668889247793&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/x-2131738668889247793.jpg" width="260" alt="A Korean drama held in one take" title="A Korean drama held in one take"></a>
 
-`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2131738668889247793) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131738668889247793&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2131738668889247793) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131738668889247793&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1557,7 +1557,7 @@ Avoid: text, logos, HDR, crushed blacks, neon, teal-and-orange, glow, sparkles, 
 <a id="fal-evening-push"></a>
 ### Evening light pushes in on a still
 
-`Kling 4.5 Preview` · [fal OpenAPI](https://fal.ai/api/openapi/queue/openapi.json?endpoint_id=kling/v4.5-preview/image-to-video) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-evening-push&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [fal OpenAPI](https://fal.ai/api/openapi/queue/openapi.json?endpoint_id=kling/v4.5-preview/image-to-video) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-evening-push&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1571,9 +1571,9 @@ The camera slowly pushes in on @image_1 as a gentle breeze moves through the sce
 <a id="fal-fox-snow"></a>
 ### A fox rises from the snow
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-fox-snow&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/fal-fox-snow.jpg" width="260" alt="A fox rises from the snow" title="A fox rises from the snow"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-fox-snow&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/fal-fox-snow.jpg" width="260" alt="A fox rises from the snow" title="A fox rises from the snow"></a>
 
-`Kling 4.5 Preview` · [fal](https://fal.ai/models/kling/v4.5-preview/image-to-video?share=5bd331e5-78b6-4d77-beac-4097c3fbfc72) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-fox-snow&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [fal](https://fal.ai/models/kling/v4.5-preview/image-to-video?share=5bd331e5-78b6-4d77-beac-4097c3fbfc72) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-fox-snow&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1587,7 +1587,7 @@ The fox in @image_1 lifts its head, ears twitching, then stands and trots throug
 <a id="fb-ceramic-crack"></a>
 ### Start → end frames for a repaired ceramic bowl
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-ceramic-crack&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-ceramic-crack&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1601,7 +1601,7 @@ Begin at @image_1, two matching pieces of a blue ceramic bowl separated on gray 
 <a id="fb-rooftop-night"></a>
 ### Start → end frames from rooftop dusk to the first song
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-rooftop-night&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-rooftop-night&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1615,7 +1615,7 @@ Use @image_1 as an empty rooftop with orange sunset and a wired standing microph
 <a id="fb-theater-morning"></a>
 ### Start → end frames for an empty theater at dawn
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-theater-morning&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-theater-morning&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1629,9 +1629,9 @@ Use @image_1 as the dark theater aisle with closed red curtains and @image_2 as 
 <a id="pika-jelly-dive"></a>
 ### Jelly dive
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-jelly-dive&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-jelly-dive.jpg" width="260" alt="Jelly dive" title="Jelly dive"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-jelly-dive&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-jelly-dive.jpg" width="260" alt="Jelly dive" title="Jelly dive"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-814b-9c68-c250a330ce50) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-jelly-dive&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-814b-9c68-c250a330ce50) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-jelly-dive&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1645,9 +1645,9 @@ The swimmer bounces twice on the end of the board, raises her arms and dives in 
 <a id="pika-paper-leaf-pile"></a>
 ### Paper leaf pile
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-paper-leaf-pile&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-paper-leaf-pile.jpg" width="260" alt="Paper leaf pile" title="Paper leaf pile"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-paper-leaf-pile&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-paper-leaf-pile.jpg" width="260" alt="Paper leaf pile" title="Paper leaf pile"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-811a-b93c-e8d9878945e1) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-paper-leaf-pile&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-811a-b93c-e8d9878945e1) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-paper-leaf-pile&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1661,9 +1661,9 @@ A white borzoi in a knitted tangerine jumper lopes across a cream studio floor, 
 <a id="pika-tangerine-room"></a>
 ### Tangerine room
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-tangerine-room&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-tangerine-room.jpg" width="260" alt="Tangerine room" title="Tangerine room"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-tangerine-room&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/pika-tangerine-room.jpg" width="260" alt="Tangerine room" title="Tangerine room"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81cc-a49e-e7bbf4a1abe0) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-tangerine-room&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81cc-a49e-e7bbf4a1abe0) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-tangerine-room&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -1677,9 +1677,9 @@ Locked camera. Real tangerines start rolling in through the open window of the l
 <a id="runware-organ-start-frame"></a>
 ### Pipe organ bellows from the first frame
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-organ-start-frame&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/runware-organ-start-frame.jpg" width="260" alt="Pipe organ bellows from the first frame" title="Pipe organ bellows from the first frame"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-organ-start-frame&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="previews/runware-organ-start-frame.jpg" width="260" alt="Pipe organ bellows from the first frame" title="Pipe organ bellows from the first frame"></a>
 
-`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-organ-start-frame&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-organ-start-frame&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>

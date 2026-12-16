@@ -5,9 +5,9 @@
 <a id="x-2132137848446804431"></a>
 ### Beatbox and double-time rap in a tunnel
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132137848446804431&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2132137848446804431.jpg" width="260" alt="Beatbox and double-time rap in a tunnel" title="Beatbox and double-time rap in a tunnel"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132137848446804431&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2132137848446804431.jpg" width="260" alt="Beatbox and double-time rap in a tunnel" title="Beatbox and double-time rap in a tunnel"></a>
 
-`Kling 4.5 Preview` · [@plasm0](https://x.com/plasm0/status/2132137848446804431) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132137848446804431&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@plasm0](https://x.com/plasm0/status/2132137848446804431) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132137848446804431&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -46,7 +46,7 @@ Audio priorities: the beatbox must sound like a real human mouth through a singl
 <a id="fb-bus-stop-cypher"></a>
 ### A bus stop becomes the rhythm section
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-bus-stop-cypher&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-bus-stop-cypher&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -64,7 +64,7 @@ Blue-hour bus stop outside a closed market. Three friends make an original beat 
 <a id="fb-fridge-voice"></a>
 ### The fridge hum becomes the hook
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-fridge-voice&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-fridge-voice&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -78,7 +78,7 @@ Square close-up of a singer sitting on the kitchen floor in the blue light of an
 <a id="fb-laundromat-chorus"></a>
 ### A laundromat lights up on the chorus
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-laundromat-chorus&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-laundromat-chorus&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -96,7 +96,7 @@ Vertical live-action music video. Midnight laundromat, lavender fluorescent spil
 <a id="fb-quarry-duet"></a>
 ### Two singers trade one line across a quarry
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-quarry-duet&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-quarry-duet&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -114,9 +114,9 @@ At blue hour two vocalists face one another from opposite ends of a flooded ston
 <a id="runware-drain-line"></a>
 ### Drain Line chorus draft
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-drain-line&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/runware-drain-line.jpg" width="260" alt="Drain Line chorus draft" title="Drain Line chorus draft"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-drain-line&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/runware-drain-line.jpg" width="260" alt="Drain Line chorus draft" title="Drain Line chorus draft"></a>
 
-`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-drain-line&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-drain-line&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>

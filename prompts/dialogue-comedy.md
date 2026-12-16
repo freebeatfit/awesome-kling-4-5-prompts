@@ -5,9 +5,9 @@
 <a id="x-2132455644225749331"></a>
 ### Separate Honeymoons
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132455644225749331&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2132455644225749331.jpg" width="260" alt="Separate Honeymoons" title="Separate Honeymoons"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132455644225749331&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2132455644225749331.jpg" width="260" alt="Separate Honeymoons" title="Separate Honeymoons"></a>
 
-`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2132455644225749331) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132455644225749331&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2132455644225749331) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132455644225749331&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -279,7 +279,7 @@
 <a id="x-2131698571703730203"></a>
 ### Four lines of Japanese dialogue by the river
 
-`Kling 4.5 Preview` · [@tanabe_fragm](https://x.com/tanabe_fragm/status/2131698571703730203) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131698571703730203&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@tanabe_fragm](https://x.com/tanabe_fragm/status/2131698571703730203) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131698571703730203&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -301,7 +301,7 @@ Audio is only their voices, footsteps, the river, and distant traffic — no bac
 <a id="fb-checkout-ramen"></a>
 ### A cashier checks out an invisible bowl
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-checkout-ramen&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-checkout-ramen&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -318,7 +318,7 @@ Late-night corner shop. Vertical medium two-shot across the counter. A cashier w
 <a id="fb-keys-at-breakfast"></a>
 ### The keys stay on the breakfast table
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-keys-at-breakfast&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-keys-at-breakfast&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -336,7 +336,7 @@ A small kitchen in morning light. Siblings sit opposite one another. On the tabl
 <a id="fb-room-service"></a>
 ### Room service delivers a single ice cube
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-room-service&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-room-service&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -354,9 +354,9 @@ Night hotel corridor, warm practical lights. One bellhop holds a silver tray and
 <a id="pika-verdict"></a>
 ### The verdict
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-verdict&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/pika-verdict.jpg" width="260" alt="The verdict" title="The verdict"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-verdict&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/pika-verdict.jpg" width="260" alt="The verdict" title="The verdict"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-8180-8cb5-e1bfc23fc0f6) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-verdict&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-8180-8cb5-e1bfc23fc0f6) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-verdict&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -382,9 +382,9 @@ Avoid: text, logos, HDR, crushed blacks, neon, teal-and-orange, slow motion, cry
 <a id="runware-organ-volunteer"></a>
 ### Pipe organ volunteer briefing
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-organ-volunteer&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/runware-organ-volunteer.jpg" width="260" alt="Pipe organ volunteer briefing" title="Pipe organ volunteer briefing"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-organ-volunteer&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/runware-organ-volunteer.jpg" width="260" alt="Pipe organ volunteer briefing" title="Pipe organ volunteer briefing"></a>
 
-`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-organ-volunteer&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-organ-volunteer&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>

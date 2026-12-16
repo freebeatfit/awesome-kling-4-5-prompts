@@ -5,9 +5,9 @@
 <a id="x-2132268398503772345"></a>
 ### Fisheye ink animation and a weapon transformation
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132268398503772345&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2132268398503772345.jpg" width="260" alt="Fisheye ink animation and a weapon transformation" title="Fisheye ink animation and a weapon transformation"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132268398503772345&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2132268398503772345.jpg" width="260" alt="Fisheye ink animation and a weapon transformation" title="Fisheye ink animation and a weapon transformation"></a>
 
-`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132268398503772345&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2132268398503772345) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132268398503772345&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -23,9 +23,9 @@
 <a id="x-2132223767879569417"></a>
 ### Hotaru and the ruined shrine
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132223767879569417&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2132223767879569417.jpg" width="260" alt="Hotaru and the ruined shrine" title="Hotaru and the ruined shrine"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132223767879569417&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2132223767879569417.jpg" width="260" alt="Hotaru and the ruined shrine" title="Hotaru and the ruined shrine"></a>
 
-`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2132223767879569417) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132223767879569417&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@IamEmily2050](https://x.com/IamEmily2050/status/2132223767879569417) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132223767879569417&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -186,9 +186,9 @@
 <a id="x-2132517559983276157"></a>
 ### A tabby runs a rainy ramen stall
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132517559983276157&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2132517559983276157.jpg" width="260" alt="A tabby runs a rainy ramen stall" title="A tabby runs a rainy ramen stall"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132517559983276157&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2132517559983276157.jpg" width="260" alt="A tabby runs a rainy ramen stall" title="A tabby runs a rainy ramen stall"></a>
 
-`Kling 4.5 Preview` · [@minchoi](https://x.com/minchoi/status/2132517559983276157) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2132517559983276157&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@minchoi](https://x.com/minchoi/status/2132517559983276157) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2132517559983276157&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -202,7 +202,7 @@ A tabby cat runs a tiny ramen stall on a rainy night and proudly serves a steami
 <a id="fb-bell-cloud"></a>
 ### A cloud apprentice catches a falling bell
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-bell-cloud&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-bell-cloud&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -220,7 +220,7 @@ Pastel cel animation with windswept pencil lines. A novice cloud shepherd in a m
 <a id="fb-paper-wasp"></a>
 ### A paper wasp steals the carnival lights
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-paper-wasp&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-paper-wasp&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -237,7 +237,7 @@ Pastel cel animation with windswept pencil lines. A novice cloud shepherd in a m
 <a id="fb-train-shadow"></a>
 ### The shadow train outruns its engine
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-train-shadow&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-train-shadow&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -255,7 +255,7 @@ Hand-drawn cel anime, navy night and sodium-orange light. A short freight engine
 <a id="higgsfield-pool-anime"></a>
 ### Fire and ice in a drained swimming pool
 
-`Kling 4.5 Preview` · [Higgsfield](https://open.higgsfield.ai/models/kling-video/v4.5-preview/text-to-video/playground) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=higgsfield-pool-anime&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Higgsfield](https://open.higgsfield.ai/models/kling-video/v4.5-preview/text-to-video/playground) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=higgsfield-pool-anime&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -269,9 +269,9 @@ Hand-drawn cel anime, navy night and sodium-orange light. A short freight engine
 <a id="pika-paper-whale"></a>
 ### Paper whale
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-paper-whale&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/pika-paper-whale.jpg" width="260" alt="Paper whale" title="Paper whale"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-paper-whale&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/pika-paper-whale.jpg" width="260" alt="Paper whale" title="Paper whale"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81cf-90c1-f6aca3257c22) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-paper-whale&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81cf-90c1-f6aca3257c22) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-paper-whale&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>

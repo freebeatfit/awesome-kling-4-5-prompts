@@ -5,9 +5,9 @@
 <a id="x-2131292990962549182"></a>
 ### A sapling casts the shadow of a mature tree
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131292990962549182&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2131292990962549182.jpg" width="260" alt="A sapling casts the shadow of a mature tree" title="A sapling casts the shadow of a mature tree"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131292990962549182&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2131292990962549182.jpg" width="260" alt="A sapling casts the shadow of a mature tree" title="A sapling casts the shadow of a mature tree"></a>
 
-`Kling 4.5 Preview` · [@umesh_ai](https://x.com/umesh_ai/status/2131292990962549182) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131292990962549182&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@umesh_ai](https://x.com/umesh_ai/status/2131292990962549182) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131292990962549182&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -21,7 +21,7 @@
 <a id="fal-lighthouse"></a>
 ### A lighthouse keeper climbs at dusk
 
-`Kling 4.5 Preview` · [fal OpenAPI](https://fal.ai/api/openapi/queue/openapi.json?endpoint_id=kling/v4.5-preview/text-to-video) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-lighthouse&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [fal OpenAPI](https://fal.ai/api/openapi/queue/openapi.json?endpoint_id=kling/v4.5-preview/text-to-video) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-lighthouse&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -35,7 +35,7 @@ A lighthouse keeper climbs a spiral staircase at dusk, lantern in hand, as waves
 <a id="fb-last-ferry"></a>
 ### The last ferry waits for one passenger
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-last-ferry&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-last-ferry&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -53,7 +53,7 @@ Rainy island ferry dock. The ferry captain keeps spotting something that makes h
 <a id="fb-last-seat"></a>
 ### One empty seat at the end of the world
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-last-seat&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-last-seat&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -71,7 +71,7 @@ A town cinema is shutting down. The last audience member is an elderly tailor wh
 <a id="fb-spare-key"></a>
 ### The spare key under the floorboard
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-spare-key&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-spare-key&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -89,7 +89,7 @@ A narrow walk-up hallway on moving day. A red skipping rope is tied around the h
 <a id="higgsfield-cinematic-sunset"></a>
 ### A cinematic scene at sunset
 
-`Kling 4.5 Preview` · [Higgsfield](https://open.higgsfield.ai/models/kling-video/v4.5-preview/text-to-video/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=higgsfield-cinematic-sunset&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Higgsfield](https://open.higgsfield.ai/models/kling-video/v4.5-preview/text-to-video/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=higgsfield-cinematic-sunset&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -103,9 +103,9 @@ A cinematic scene at sunset
 <a id="pika-parasol-spiral"></a>
 ### Parasol spiral
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-parasol-spiral&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/pika-parasol-spiral.jpg" width="260" alt="Parasol spiral" title="Parasol spiral"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-parasol-spiral&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/pika-parasol-spiral.jpg" width="260" alt="Parasol spiral" title="Parasol spiral"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81ed-9870-c8b9e9713fe2) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-parasol-spiral&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81ed-9870-c8b9e9713fe2) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-parasol-spiral&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -131,9 +131,9 @@ Avoid: text, logos, HDR, crushed blacks, neon, teal-and-orange, glow, sparkles, 
 <a id="pika-wave-flats"></a>
 ### Wave flats
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-wave-flats&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/pika-wave-flats.jpg" width="260" alt="Wave flats" title="Wave flats"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-wave-flats&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/pika-wave-flats.jpg" width="260" alt="Wave flats" title="Wave flats"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-8127-bfe4-f8c4b17a3404) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-wave-flats&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-8127-bfe4-f8c4b17a3404) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-wave-flats&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -163,9 +163,9 @@ Avoid: text, logos, HDR, crushed blacks, neon, teal-and-orange, glow, sparkles, 
 <a id="runware-organ-bellows"></a>
 ### Pipe organ bellows
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-organ-bellows&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/runware-organ-bellows.jpg" width="260" alt="Pipe organ bellows" title="Pipe organ bellows"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-organ-bellows&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/runware-organ-bellows.jpg" width="260" alt="Pipe organ bellows" title="Pipe organ bellows"></a>
 
-`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-organ-bellows&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-organ-bellows&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>

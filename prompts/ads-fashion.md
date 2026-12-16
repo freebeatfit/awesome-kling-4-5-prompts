@@ -5,9 +5,9 @@
 <a id="fal-latte-leaf"></a>
 ### Leaf in latte foam
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-latte-leaf&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/fal-latte-leaf.jpg" width="260" alt="Leaf in latte foam" title="Leaf in latte foam"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-latte-leaf&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/fal-latte-leaf.jpg" width="260" alt="Leaf in latte foam" title="Leaf in latte foam"></a>
 
-`Kling 4.5 Preview` · [fal](https://fal.ai/models/kling/v4.5-preview/text-to-video?share=41f79b4d-7ca6-4d09-84bb-6876ef66fa1e) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-latte-leaf&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [fal](https://fal.ai/models/kling/v4.5-preview/text-to-video?share=41f79b4d-7ca6-4d09-84bb-6876ef66fa1e) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-latte-leaf&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -21,7 +21,7 @@ Close-up of a barista pouring steamed milk into a cup, a leaf pattern forming in
 <a id="fb-loop-station"></a>
 ### A pocket looper turns workshop sounds into a beat
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-loop-station&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-loop-station&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -38,7 +38,7 @@ Vertical product spot, cool drafting table and warm work lamp. A brushed-silver 
 <a id="fb-rain-shell"></a>
 ### A rain shell turns one falling bead into the reveal
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-rain-shell&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-rain-shell&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -55,7 +55,7 @@ A deep-orange cycling rain shell zipped onto a matte black mannequin. The invisi
 <a id="fb-reusable-bottle"></a>
 ### A bottle ad built around one click
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-reusable-bottle&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-reusable-bottle&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -69,9 +69,9 @@ Square studio spot for a moss-green steel bottle with a cream cap. A single hand
 <a id="runware-rare-book-cradle"></a>
 ### Rare-book cradle showcase from an end frame
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-rare-book-cradle&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/runware-rare-book-cradle.jpg" width="260" alt="Rare-book cradle showcase from an end frame" title="Rare-book cradle showcase from an end frame"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-rare-book-cradle&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/runware-rare-book-cradle.jpg" width="260" alt="Rare-book cradle showcase from an end frame" title="Rare-book cradle showcase from an end frame"></a>
 
-`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=runware-rare-book-cradle&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Runware](https://runware.ai/docs/models/klingai-video-4-5-preview/examples) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=runware-rare-book-cradle&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>

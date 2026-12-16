@@ -5,9 +5,9 @@
 <a id="x-2131774813974696376"></a>
 ### Copper-helmet sword practice at dusk
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131774813974696376&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2131774813974696376.jpg" width="260" alt="Copper-helmet sword practice at dusk" title="Copper-helmet sword practice at dusk"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131774813974696376&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2131774813974696376.jpg" width="260" alt="Copper-helmet sword practice at dusk" title="Copper-helmet sword practice at dusk"></a>
 
-`Kling 4.5 Preview` · [@aiIgnatius](https://x.com/aiIgnatius/status/2131774813974696376) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131774813974696376&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@aiIgnatius](https://x.com/aiIgnatius/status/2131774813974696376) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131774813974696376&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -21,9 +21,9 @@ Cinematic 30-second sequence of a woman practising her sword skills in the middl
 <a id="x-2131416055134216523"></a>
 ### Rodeo bull ride with smash cuts
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131416055134216523&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2131416055134216523.jpg" width="260" alt="Rodeo bull ride with smash cuts" title="Rodeo bull ride with smash cuts"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131416055134216523&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/x-2131416055134216523.jpg" width="260" alt="Rodeo bull ride with smash cuts" title="Rodeo bull ride with smash cuts"></a>
 
-`Kling 4.5 Preview` · [@gillesguerraz](https://x.com/gillesguerraz/status/2131416055134216523) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=x-2131416055134216523&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [@gillesguerraz](https://x.com/gillesguerraz/status/2131416055134216523) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=x-2131416055134216523&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -37,9 +37,9 @@ Multishot : man is riding a wild bull, rodeo, fast smash cuts, shaky handheld ca
 <a id="fal-rain-tram"></a>
 ### Red tram in a rain-soaked city
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-rain-tram&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/fal-rain-tram.jpg" width="260" alt="Red tram in a rain-soaked city" title="Red tram in a rain-soaked city"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-rain-tram&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/fal-rain-tram.jpg" width="260" alt="Red tram in a rain-soaked city" title="Red tram in a rain-soaked city"></a>
 
-`Kling 4.5 Preview` · [fal](https://fal.ai/models/kling/v4.5-preview/text-to-video?share=04fafb7d-af3b-4dd3-88fa-41ff122b107a) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fal-rain-tram&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [fal](https://fal.ai/models/kling/v4.5-preview/text-to-video?share=04fafb7d-af3b-4dd3-88fa-41ff122b107a) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fal-rain-tram&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -53,7 +53,7 @@ A tracking shot follows a red vintage tram through a rain-soaked city street at 
 <a id="fb-kite-rooftops"></a>
 ### A kite relay crosses three rooftops
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-kite-rooftops&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-kite-rooftops&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -71,7 +71,7 @@ Late afternoon on a row of low seaside rooftops. A long crimson kite tail keeps 
 <a id="fb-roller-rink"></a>
 ### Two skaters save the last rink record
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-roller-rink&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-roller-rink&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -88,7 +88,7 @@ Indoor roller rink after closing. A vinyl record rolls upright across the glossy
 <a id="fb-sailcloth-sprint"></a>
 ### A sailcloth sprint ends at the harbor flagpole
 
-`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=fb-sailcloth-sprint&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · Freebeat original · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=fb-sailcloth-sprint&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
@@ -102,9 +102,9 @@ A sailmaker's apprentice in a striped shirt races beside a strip of sailcloth bl
 <a id="pika-leek-duel"></a>
 ### Leek duel
 
-<a href="https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-leek-duel&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/pika-leek-duel.jpg" width="260" alt="Leek duel" title="Leek duel"></a>
+<a href="https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-leek-duel&amp;utm_source=github&amp;utm_medium=awesome&amp;utm_campaign=kling-4-5"><img src="../previews/pika-leek-duel.jpg" width="260" alt="Leek duel" title="Leek duel"></a>
 
-`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81bb-92dd-d193ca87b61b) · **[Try it on Freebeat →](https://freebeat.ai/kling-ai-video-generator?prompt_id=pika-leek-duel&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
+`Kling 4.5 Preview` · [Pika](https://pika.art/learn/kling-4-5-preview-prompt-guide#43423e1d-26f4-81bb-92dd-d193ca87b61b) · **[Try it on Freebeat →](https://freebeat.ai/kling-4-5-ai-video-generator?prompt_id=pika-leek-duel&utm_source=github&utm_medium=awesome&utm_campaign=kling-4-5)**
 
 <details>
 <summary>Prompt</summary>
